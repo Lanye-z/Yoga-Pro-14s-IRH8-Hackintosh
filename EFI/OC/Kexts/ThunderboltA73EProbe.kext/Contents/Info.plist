@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>English</string>
+	<key>CFBundleGetInfoString</key>
+	<string>EXPERIMENT ONLY - unverified Apple NHI Type4 compatibility with Intel 8086:A73E</string>
+	<key>CFBundleIdentifier</key>
+	<string>org.yoga.experimental.ThunderboltA73EProbe</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>ThunderboltA73EProbe</string>
+	<key>CFBundlePackageType</key>
+	<string>KEXT</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>0.1.0</string>
+	<key>OSBundleRequired</key>
+	<string>Root</string>
+	<key>OSBundleLibraries</key>
+	<dict/>
+	<key>IOKitPersonalities</key>
+	<dict>
+		<key>Yoga A73E NHI Type4 - UNSUPPORTED EXPERIMENT</key>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>com.apple.driver.AppleThunderboltNHI</string>
+			<key>IOClass</key>
+			<string>AppleThunderboltHALType4</string>
+			<key>IOProviderClass</key>
+			<string>IOPCIDevice</string>
+			<key>IOPCIMatch</key>
+			<string>0xA73E8086</string>
+			<key>IOPCIClassMatch</key>
+			<string>0x0C034000&amp;0xFFFFFF00</string>
+		</dict>
+	</dict>
+</dict>
+</plist>
