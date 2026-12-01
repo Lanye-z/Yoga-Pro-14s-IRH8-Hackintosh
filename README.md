@@ -1,6 +1,8 @@
 # Yoga Pro 14s IRH8 Hackintosh
 
-联想 Yoga Pro 14s IRH8（82Y7）的 OpenCore EFI，面向 Intel Core i9-13900H / Iris Xe Graphics（8086:A7A0），基于定制 WhateverXe 0.8.3 适配 macOS Tahoe（26）。
+[English](README_EN.md) | **简体中文**
+
+联想 Yoga Pro 14s IRH8（82Y7）的 OpenCore EFI，面向 Intel Core i9-13900H / Iris Xe Graphics（8086:A7A0），基于定制 WhateverXe 0.8.3 适配 macOS Tahoe 26.7.1。
 
 > 本项目仍处于持续适配阶段。以下为维护者在本机的阶段性实测结果，不代表所有同型号或不同硬件配置均可直接使用。
 
@@ -8,7 +10,7 @@
 
 | 功能 | 状态 | 说明 |
 | --- | --- | --- |
-| macOS 启动 | ✅ 已实现 | OpenCore 引导 macOS Tahoe |
+| macOS 启动 | ✅ 已实现 | OpenCore 引导 macOS Tahoe 26.7.1 |
 | Iris Xe 核显 / Metal | ✅ 已实测 | 8086:A7A0，采用定制 WhateverXe |
 | 内置屏幕 | ✅ 已实测 | 3072 × 1920，已实现 120 Hz，长期稳定性仍需验证 |
 | 机身 HDMI | ✅ 已实测 | 3840 × 2160 @ 60 Hz，已修复测试显示器的伪色问题 |
@@ -31,7 +33,7 @@
 | CPU | Intel Core i9-13900H |
 | iGPU | Intel Iris Xe Graphics，PCI ID 8086:A7A0 |
 | 内屏 | 3072 × 1920，最高 120 Hz |
-| macOS | Tahoe（26） |
+| 实测 macOS 版本 | Tahoe 26.7.1 |
 | SMBIOS | MacBookPro16,2 |
 | WhateverXe | 0.8.3（定制构建） |
 | Lilu / VirtualSMC | 1.7.3 / 1.3.9 |
