@@ -81,7 +81,6 @@
 - **隔空投送等 Apple 生态功能**：暂不标记为完整支持。
 - 其余硬件功能以及其他 macOS 版本的兼容性仍需进一步测试。
 
-欢迎通过 [Issues](https://github.com/Lanye-z/Yoga-Pro-14s-IRH8-Hackintosh/issues) 反馈问题。请附机型、BIOS / macOS 版本、问题复现步骤及脱敏日志，不要提交个人 SMBIOS、MAC 地址或 Wi-Fi 密码。
 
 ## 致谢
 
